@@ -26,20 +26,12 @@ def cor_mensagem(nivel):
         return Fore.WHITE
     
 def mensagem(nivel):
-    if nivel == 1:
-        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
-    elif nivel == 2:
-        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
-    elif nivel == 3:
-        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
-    elif nivel == 4:
-        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
-    elif nivel == 5:
-        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
+    if nivel == 1 or nivel == 2 or nivel == 3 or nivel == 4 or nivel == 5:
+        print(cor_mensagem(nivel) + f"Nível {nivel}: {mensagens[nivel]}")
     else:
-        print(cor_mensagem + f"Nível {niveis}: Não encontrado!")
+        print(cor_mensagem(nivel) + f"Nível {nivel}: Não encontrado!")
     
 nivel = random.choice(niveis)
-cor_mensagem
-print(mensagem)
+cor_mensagem(nivel)
+print(mensagem(nivel))
 print(Style.RESET_ALL)
