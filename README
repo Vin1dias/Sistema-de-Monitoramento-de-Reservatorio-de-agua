@@ -1,0 +1,56 @@
+# 💧 Sistema de Monitoramento de Reservatório
+
+## 📌 Descrição
+
+Este projeto consiste em um sistema simples desenvolvido em Python para monitorar o nível de água de um reservatório.
+
+O programa exibe mensagens no terminal com diferentes cores, facilitando a identificação da situação do reservatório de forma rápida e visual.
+
+---
+
+## ⚙️ Funcionalidades
+
+* Geração aleatória do nível do reservatório
+* Exibição de mensagens conforme o nível da água
+* Uso de cores no terminal para indicar o estado:
+
+  * 🔴 Muito baixo (crítico)
+  * 🟡 Baixo
+  * 🟢 Médio
+  * 🔵 Alto
+  * 🔷 Muito alto (alerta)
+
+---
+
+## 🧠 Lógica do Programa
+
+O sistema trabalha com:
+
+* Uma lista contendo os níveis possíveis (`1 a 5`)
+* Estruturas condicionais (`if` e `elif`) para definir as cores
+* Uma função responsável por determinar a cor com base no nível
+* Uma função que exibe a mensagem formatada no terminal
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* Python 3
+* Biblioteca `colorama`
+
+---
+
+## 📊 Exemplo de Saída
+
+```id="902174"
+Nível 2: Baixo
+```
+
+*(A mensagem será exibida na cor correspondente ao nível)*
+
+---
+
+## 👨‍💻 Autor
+Vinicius Dias Barrientos
+
+Projeto desenvolvido para fins de aprendizado em lógica de programação e uso de bibliotecas externas em Python.

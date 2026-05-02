@@ -35,3 +35,5 @@ nivel = random.choice(niveis)
 cor_mensagem(nivel)
 print(mensagem(nivel))
 print(Style.RESET_ALL)
+
+##projeto criado para fins educativos e desenvolvimento pessoal em desenvolvimento de sistemas
