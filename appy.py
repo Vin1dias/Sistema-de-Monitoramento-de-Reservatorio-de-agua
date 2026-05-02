@@ -11,21 +11,35 @@ mensagens = {
     5: "Muito alto (Alerta!)"
 }
 
-def cor_mensagem(niveis):
-    if niveis == 1:
+def cor_mensagem(nivel):
+    if nivel == 1:
         return Fore.RED
-    elif niveis == 2:
+    elif nivel == 2:
         return Fore.YELLOW
-    elif niveis == 3:
+    elif nivel == 3:
         return Fore.GREEN
-    elif niveis ==4:
+    elif nivel ==4:
         return Fore.CYAN
-    elif niveis ==5:
+    elif nivel ==5:
         return Fore.BLUE
     else:
         return Fore.WHITE
     
-for nivel in niveis:
-    cor =cor_mensagem(nivel)
-    print(cor + f"Nível {nivel}: {mensagens[nivel]}")
+def mensagem(nivel):
+    if nivel == 1:
+        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
+    elif nivel == 2:
+        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
+    elif nivel == 3:
+        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
+    elif nivel == 4:
+        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
+    elif nivel == 5:
+        print(cor_mensagem + f"Nível {niveis}: {mensagens[niveis]}")
+    else:
+        print(cor_mensagem + f"Nível {niveis}: Não encontrado!")
     
+nivel = random.choice(niveis)
+cor_mensagem
+print(mensagem)
+print(Style.RESET_ALL)
